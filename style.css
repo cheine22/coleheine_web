@@ -96,8 +96,20 @@ footer > span:last-child { white-space: nowrap; }
   .card img.face { padding: 7px; }
   .card .text { align-self: center; flex: 1; min-width: 0; padding: 0 16px; }
   .card strong { font-size: 19px; }
-  footer { margin-top: 38px; }
-  footer .mail { flex-direction: column; }
+  /* phones: the footer stays pinned to the bottom of the screen */
+  main { padding-bottom: 96px; }
+  footer {
+    align-items: flex-end;
+    background: var(--blue);
+    bottom: 0;
+    left: 0;
+    margin: 0;
+    padding: 12px 20px calc(12px + env(safe-area-inset-bottom, 0px));
+    position: fixed;
+    right: 0;
+    z-index: 5;
+  }
+  footer .mail { flex-direction: column; gap: 3px; }
 }
 
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
