@@ -3,8 +3,8 @@
    hairlines, the soft wash of light) is derived from it. A serif for the
    name and bio (Newsreader), a quiet sans for labels (Inter).
 
-   When --blue changes, also run:  python3 tools/make_cph_icon.py '#rrggbb'
-   and update the theme-color meta tag in index.html. */
+   When --blue changes, also run:  python3 tools/make_icon.py '#rrggbb'
+   and update the theme-color meta tag in src/index.html. */
 
 :root {
   color-scheme: dark;
