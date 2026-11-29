@@ -4,7 +4,7 @@ The front door at coleheine.com: name, a short bio, and three picture links
 (LinkedIn, colesurfs, Photography Portfolio). One static page, white type on
 one dark blue. Python 3 standard library only; nothing to install.
 
-The photography site it links to lives in its own repo (`~/coleheine.com`,
+The photography site it links to lives in its own repo (`../web-portfolio`,
 planned address portfolio.coleheine.com).
 
 ## Editing

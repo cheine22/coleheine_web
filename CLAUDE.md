@@ -1,8 +1,9 @@
 # coleheine.com landing page
 
 Cole's front-door page: one static HTML page built from `src/` + `bio.md`
-into `docs/`. Split out of the photography repo (`~/coleheine.com`) on
-2026-11-29; see README.md.
+into `docs/`. Split out of the photography repo (`../web-portfolio`) on 2026-11-29; see
+README.md. Both live in the plain folder `~/coleheine.com` beside `colesurfs`
+and `anki-dashboard`.
 
 ## Rules
 
