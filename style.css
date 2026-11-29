@@ -8,11 +8,11 @@
 
 :root {
   color-scheme: dark;
-  --blue: #13294b;
+  --blue: #1e2a4c;
   /* fallbacks for browsers without color-mix(); overridden just below */
-  --panel: #24385a;
-  --line: #3a4d6c;
-  --wash: #1f3455;
+  --panel: #323d5c;
+  --line: #4b5570;
+  --wash: #2e3959;
   --white: #ffffff;
   --soft: rgba(255, 255, 255, 0.84);
   --muted: rgba(255, 255, 255, 0.6);
