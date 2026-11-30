@@ -38,13 +38,14 @@ When the blue changes, also update the `theme-color` meta tag in
 `src/index.html` and run `python3 tools/make_icon.py '#rrggbb'` (the
 photography repo has the same tool for its sidebar icon).
 
-## Publishing (not set up yet)
+## Publishing (not switched on yet)
 
-Intended host: GitHub Pages, serving the `docs/` folder of the `main` branch,
-with the custom domain coleheine.com. To do when ready: create the GitHub
-repo, push, enable Pages for `main` / `docs`, set the custom domain (GitHub
-adds a `docs/CNAME` file; `build.py` leaves it in place), and point the
-domain's DNS at GitHub.
+The repo is on GitHub as `cheine22/coleheine_web` (public). Intended host:
+GitHub Pages, serving the `docs/` folder of the `main` branch, with the custom
+domain coleheine.com. To do when ready: enable Pages for `main` / `docs`, set
+the custom domain (GitHub adds a `docs/CNAME` file; `build.py` leaves it in
+place), and point the domain's DNS at GitHub. Until then pushing only stores
+the code; nothing is served.
 
 ## Layout
 

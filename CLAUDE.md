@@ -21,4 +21,6 @@ and `anki-dashboard`.
   appends `?v=<hash>` to them.
 - The colesurfs card image is a capture of his dashboard's wind map (21 Oct
   2026, 11 AM, zoom 6 centred 39.28, -69.95) that he chose himself.
-- Not deployed yet — do not create remotes, push, or touch DNS unless asked.
+- GitHub: `cheine22/coleheine_web` (public; the local folder is still named
+  `coleheine-landing`). GitHub Pages is NOT enabled and DNS still points at
+  Adobe — do not enable Pages or touch DNS unless asked. Push only when asked.
