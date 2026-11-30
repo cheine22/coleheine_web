@@ -40,9 +40,11 @@ photography repo has the same tool for its sidebar icon).
 
 ## Publishing (not switched on yet)
 
-The repo is on GitHub as `cheine22/coleheine_web` (public). Intended host:
-GitHub Pages, serving the `docs/` folder of the `main` branch, with the custom
-domain coleheine.com. To do when ready: enable Pages for `main` / `docs`, set
+The repo is on GitHub as `cheine22/coleheine_web`, private until the page is
+ready. Intended host: GitHub Pages, serving the `docs/` folder of the `main`
+branch, with the custom domain coleheine.com. To do when ready: make the repo
+public (a free GitHub account can only publish Pages from a public repo),
+enable Pages for `main` / `docs`, set
 the custom domain (GitHub adds a `docs/CNAME` file; `build.py` leaves it in
 place), and point the domain's DNS at GitHub. Until then pushing only stores
 the code; nothing is served.
