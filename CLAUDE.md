@@ -2,8 +2,10 @@
 
 Cole's front-door page: one static HTML page built from `src/` + `bio.md`
 into `docs/`. Split out of the photography repo (`../web-portfolio`) on 2026-11-29; see
-README.md. Both live in the plain folder `~/coleheine.com` beside `colesurfs`
-and `anki-dashboard`.
+README.md. Both live in the plain folder `~/coleheine.com` beside Cole's
+other site repos. The other sites run on the Mac mini; this page is served
+by GitHub Pages, not the mini. **This repo is public**: no machine paths,
+hostnames other than surfreport / portfolio, or secrets.
 
 ## Rules
 
@@ -19,9 +21,16 @@ and `anki-dashboard`.
 - Paths in `src/index.html` are relative (`style.css`, `assets/…`) so the page
   works at a GitHub Pages project URL as well as the custom domain; `build.py`
   appends `?v=<hash>` to them.
+- **`docs/down.html` and `docs/404.html`** are copies of the page that
+  `build.py` makes (`VARIANTS`): one extra line under the bio, `noindex`, and
+  every file loaded from `https://coleheine.com`. `down.html` is what visitors
+  see on surfreport / portfolio while the Mac mini is down, served by the
+  Cloudflare Worker in `cloudflare/` (setup, plus the old-Adobe-URL redirects
+  and Search Console, in `cloudflare/README.md`). The Worker needs the page
+  live on GitHub Pages, so the landing page must not move to the mini.
 - The colesurfs card image is a capture of his dashboard's wind map (21 Oct
   2026, 11 AM, zoom 6 centred 39.28, -69.95) that he chose himself.
-- GitHub: `cheine22/coleheine_web` (private since 2026-11-29 at Cole's request,
-  until he is sure the page is ready; do not make it public unless asked. The
-  local folder is still named `coleheine-landing`). GitHub Pages is NOT enabled and DNS still points at
-  Adobe — do not enable Pages or touch DNS unless asked. Push only when asked.
+- GitHub: `cheine22/coleheine_web`, public since 2026-12-15 so GitHub Pages
+  can serve it (the local folder is still named `coleheine-landing`). Pages
+  publishes `main` / `docs/`, so a push to `main` is a deploy. DNS cutover
+  from Adobe: `cloudflare/README.md`. Push only when asked.

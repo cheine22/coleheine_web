@@ -113,3 +113,7 @@ footer > span:last-child { white-space: nowrap; }
 }
 
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
+
+/* down.html only: the one line shown while the Mac mini is down */
+.notice { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; color: var(--white); font-size: 14.5px; line-height: 1.55; margin: -22px 0 40px; max-width: 660px; padding: 13px 17px; }
+@media (max-width: 680px) { .notice { font-size: 14px; margin: -14px 0 28px; } }

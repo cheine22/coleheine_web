@@ -42,6 +42,11 @@ class Handler(BaseHTTPRequestHandler):
             if trial:
                 page = page.replace("</head>", '<link rel="stylesheet" href="preview.css?blue=%s">\n</head>' % trial.group(1))
             return self.send(200, "text/html; charset=utf-8", page.encode("utf-8"))
+        if u.path in ("/down.html", "/404.html"):
+            # these load their files from https://coleheine.com; here, from this preview
+            with open(os.path.join(build.OUT, u.path.lstrip("/")), encoding="utf-8") as fh:
+                page = fh.read().replace(build.SITE + "/assets/", "/assets/").replace(build.SITE + "/style.css", "/style.css")
+            return self.send(200, "text/html; charset=utf-8", page.encode("utf-8"))
         rel = u.path.lstrip("/")
         full = os.path.realpath(os.path.join(build.OUT, rel))
         if not full.startswith(os.path.realpath(build.OUT) + os.sep) or not os.path.isfile(full):

@@ -38,16 +38,13 @@ When the blue changes, also update the `theme-color` meta tag in
 `src/index.html` and run `python3 tools/make_icon.py '#rrggbb'` (the
 photography repo has the same tool for its sidebar icon).
 
-## Publishing (not switched on yet)
+## Publishing
 
-The repo is on GitHub as `cheine22/coleheine_web`, private until the page is
-ready. Intended host: GitHub Pages, serving the `docs/` folder of the `main`
-branch, with the custom domain coleheine.com. To do when ready: make the repo
-public (a free GitHub account can only publish Pages from a public repo),
-enable Pages for `main` / `docs`, set
-the custom domain (GitHub adds a `docs/CNAME` file; `build.py` leaves it in
-place), and point the domain's DNS at GitHub. Until then pushing only stores
-the code; nothing is served.
+The repo is on GitHub as `cheine22/coleheine_web` (public). GitHub Pages
+serves the `docs/` folder of the `main` branch with the custom domain
+coleheine.com, so a push to `main` publishes. GitHub keeps a `docs/CNAME`
+file there; `build.py` leaves it in place. DNS, redirects and the outage
+Worker: `cloudflare/README.md`.
 
 ## Layout
 
@@ -56,6 +53,8 @@ bio.md            the bio text
 src/              index.html (template), style.css, assets/
 build.py          src + bio.md -> docs/
 serve.py          local preview on :5455
-docs/             the built site (committed; published by GitHub Pages)
+docs/             the built site (committed; published by GitHub Pages):
+                  index.html, down.html (outage page), 404.html, robots.txt, sitemap.xml
+cloudflare/       outage Worker + launch steps (DNS, redirects, Search Console)
 tools/            make_icon.py + cph-letters.png (browser-tab icon)
 ```
