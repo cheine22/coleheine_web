@@ -28,6 +28,10 @@ hostnames other than surfreport / portfolio, or secrets.
   Cloudflare Worker in `cloudflare/` (setup, plus the old-Adobe-URL redirects
   and Search Console, in `cloudflare/README.md`). The Worker needs the page
   live on GitHub Pages, so the landing page must not move to the mini.
+- **Cloudflare Web Analytics stays on** (Cole's choice, 2026-12-16). The edge
+  injects its beacon, so the CSP in `src/index.html` allows
+  `script-src https://static.cloudflareinsights.com` and
+  `connect-src https://cloudflareinsights.com`; keep both when the CSP changes.
 - **Link previews show only the CPH icon** (Cole's choice): no `og:image`,
   an `apple-touch-icon`, and every `<img>` on the page keeps `alt=""`.
   Without `og:image`, Apple's LinkPresentation (iMessage) takes the first
