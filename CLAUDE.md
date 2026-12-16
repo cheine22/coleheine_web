@@ -28,6 +28,10 @@ hostnames other than surfreport / portfolio, or secrets.
   Cloudflare Worker in `cloudflare/` (setup, plus the old-Adobe-URL redirects
   and Search Console, in `cloudflare/README.md`). The Worker needs the page
   live on GitHub Pages, so the landing page must not move to the mini.
+- **Link previews show only the CPH icon** (Cole's choice): no `og:image`,
+  an `apple-touch-icon`, and every `<img>` on the page keeps `alt=""`.
+  Without `og:image`, Apple's LinkPresentation (iMessage) takes the first
+  `<img>` that has alt text as a large preview, so the headshot came up.
 - The colesurfs card image is a capture of his dashboard's wind map (21 Oct
   2026, 11 AM, zoom 6 centred 39.28, -69.95) that he chose himself.
 - GitHub: `cheine22/coleheine_web`, public since 2026-12-15 so GitHub Pages
