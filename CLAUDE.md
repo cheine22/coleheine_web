@@ -10,8 +10,8 @@ hostnames other than surfreport / portfolio, or secrets.
 ## Rules
 
 - **Standard library only**, system Python 3.9. No packages, no Node.
-- **`docs/` is generated** by `build.py` and committed (GitHub Pages will
-  publish it). Never hand-edit `docs/`; edit `src/` or `bio.md` and rebuild.
+- **`docs/` is generated** by `build.py` and committed (GitHub Pages
+  publishes it). Never hand-edit `docs/`; edit `src/` or `bio.md` and rebuild.
   `build.py` preserves `docs/CNAME` and `docs/.nojekyll`.
 - **The look is settled:** always dark blue (`--blue`, currently `#1e2a4c`)
   with white type, Newsreader + Inter, three picture cards in the order

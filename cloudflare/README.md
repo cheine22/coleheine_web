@@ -1,5 +1,9 @@
 # Cloudflare setup for the landing page launch
 
+**Status (2026-12-16):** steps 1–4 were done on 2026-12-15 (GitHub Pages,
+the Cloudflare proxy, the Adobe-URL redirects, the `mini-outage` Worker on
+surfreport and portfolio). Step 5, Search Console, is still open.
+
 Dashboard steps, done by hand, in this order. Nothing here is automated.
 The domain's DNS is already on Cloudflare (zone `coleheine.com`).
 

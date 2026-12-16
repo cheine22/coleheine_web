@@ -5,7 +5,7 @@ The front door at coleheine.com: name, a short bio, and three picture links
 one dark blue. Python 3 standard library only; nothing to install.
 
 The photography site it links to lives in its own repo (`../web-portfolio`,
-planned address portfolio.coleheine.com).
+live at portfolio.coleheine.com).
 
 ## Editing
 
@@ -53,6 +53,9 @@ bio.md            the bio text
 src/              index.html (template), style.css, assets/
 build.py          src + bio.md -> docs/
 serve.py          local preview on :5455
+edit.py           in-browser editor for the bio and card text on :5456 (this
+                  machine only; Save rewrites bio.md / src/index.html and
+                  rebuilds docs/, never commits)
 docs/             the built site (committed; published by GitHub Pages):
                   index.html, down.html (outage page), 404.html, robots.txt, sitemap.xml
 cloudflare/       outage Worker + launch steps (DNS, redirects, Search Console)

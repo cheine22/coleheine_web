@@ -317,9 +317,21 @@ class Handler(BaseHTTPRequestHandler):
 
     do_HEAD = do_GET
 
+    def same_origin(self):
+        """Only this editor's own page may save: a local Host (no DNS rebinding),
+        a matching Origin, and a JSON body (so another site's script needs a
+        CORS preflight, which this server never grants)."""
+        here = ("localhost:%d" % PORT, "127.0.0.1:%d" % PORT)
+        origin = self.headers.get("Origin")
+        return (self.headers.get("Host") in here
+                and (origin is None or urlparse(origin).netloc in here)
+                and "application/json" in (self.headers.get("Content-Type") or ""))
+
     def do_POST(self):
         if urlparse(self.path).path != "/__save":
             return self.send(404, "text/plain; charset=utf-8", b"Not found")
+        if not self.same_origin():
+            return self.send_json(403, {"error": "Forbidden"})
         try:
             data = json.loads(self.rfile.read(int(self.headers.get("Content-Length", "0"))).decode("utf-8"))
         except ValueError:
